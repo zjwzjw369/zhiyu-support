@@ -3,26 +3,30 @@ layout: default
 title: adGame Privacy Policy
 ---
 
-# adGame 隐私政策 / Privacy Policy
+# adGame Privacy Policy / 隐私政策
 
-更新于 2026-12-20 · Updated December 20, 2026
+Updated December 25, 2026 · 更新于 2026 年 12 月 25 日
 
-adGame 无需注册。进度、收藏、音量与语言设置、代币、签到及领奖记录保存在设备上，不上传到开发者服务器。删除应用会清除本机记录，不会删除 Apple 管理的购买记录。
+**Game data** — No account is required. Progress, favorites, preferences, coins, check-ins and reward records stay on your device. Deleting the app clears these local records. It does not erase purchases managed by Apple.
 
-**购买**　Apple 负责结算。应用通过 StoreKit 验证购买和退款状态，用于确认去广告和关卡权益。开发者无法获取完整银行卡资料。
+**Purchases** — Apple processes payments. The app uses StoreKit to verify purchases and refunds so it can restore access to levels and remove ads. We do not receive your full payment card details.
 
-**广告和隐私选择**　免费版使用 Google AdMob 的插屏和可选激励广告，并通过 Google UMP 处理适用的隐私选择。依据地区、设备权限及选择，Google 及其广告合作伙伴可能处理 IP 地址及据此推断的大致位置、设备或广告标识符、广告互动、应用使用及诊断信息，用于提供和衡量广告、分析性能和防范欺诈。可在适用地区通过游戏设置中的广告隐私选项修改选择，在 iOS 隐私设置中管理相应权限。两档购买权益经验证后都将停止展示广告。
+**Ads and privacy choices** — The free game uses Google AdMob for interstitial and optional rewarded ads. The app disables ad personalization and Google's publisher first-party ID. It does not request permission to access the iOS advertising identifier. Both purchases stop ads once verified.
 
-**支持与数据请求**　主动发送的邮件及附件仅用于处理支持请求。可通过下面的邮箱申请查询或删除相关邮件。第三方处理与保留数据的方式请参阅 [Google 隐私政策](https://policies.google.com/privacy)、[Google 合作伙伴数据说明](https://policies.google.com/technologies/partner-sites)及 [Apple 隐私政策](https://www.apple.com/legal/privacy/)。
+Non-personalized ads still involve data processing. Google and its advertising partners may use your IP address to estimate your general location. They may process device identifiers, app activity, ad impressions and interactions, crash reports, performance and other diagnostics to deliver and measure ads, prevent fraud and improve reliability. Google’s User Messaging Platform processes privacy choices where applicable. Where available, open the ad privacy options in Settings to review or withdraw consent.
 
-## English
+**Support and retention** — If you email us, we use your address, message and any attachments to handle your request or investigate an ad. Please leave out sensitive information. We keep correspondence only as long as needed to handle the issue or meet legal obligations. [Email us](mailto:353360403@qq.com) to request a copy or deletion. Google and Apple manage their own records under the policies linked below.
 
-No account is required. Progress, favorites, sound and language settings, coins, check-ins and reward records remain on the device. The developer does not upload this information to a game server. Deleting the app clears local records but does not erase purchases managed by Apple.
+## 中文
 
-**Purchases** — Apple handles payment. The app uses StoreKit to verify purchases and refunds to manage ad removal and level access. The developer does not receive your full payment card details.
+**游戏数据**　无需注册。进度、收藏、偏好设置、代币、签到和领奖记录只保存在本机。删除应用会清除这些记录，不会删除 Apple 管理的购买记录。
 
-**Advertising and choices** — The free version uses Google AdMob for interstitial and optional rewarded ads and Google UMP for applicable privacy choices. Depending on your region, permissions and choices, Google and its advertising partners may process your IP address and inferred approximate location, device or advertising identifiers, ad interactions, app activity and diagnostics for ad delivery and measurement, analytics and fraud prevention. Where available, reopen advertising privacy options in game settings. You can manage device permissions in iOS privacy settings. Both purchases stop ads once verified.
+**购买**　Apple 负责结算。游戏通过 StoreKit 核实购买和退款状态，以便恢复关卡权限和去除广告。我们无法获取完整的银行卡信息。
 
-**Support and data requests** — Emails and attachments you send are used to address support requests. Contact us to request access or deletion of this correspondence. For third-party processing and retention, see [Google's privacy policy](https://policies.google.com/privacy), [Google partner disclosures](https://policies.google.com/technologies/partner-sites) and [Apple's privacy policy](https://www.apple.com/legal/privacy/).
+**广告和隐私选择**　免费版通过 Google AdMob 展示插屏广告和可选的激励广告。游戏已关闭广告个性化和 Google 的发布商第一方标识符，不会请求读取 iOS 广告标识符的权限。任一档购买验证成功后，游戏都会停止展示广告。
 
-[联系 / Contact](mailto:353360403@qq.com) · [技术支持 / Support](adgame-support.html)
+非个性化广告仍需处理部分数据。Google 及其广告合作伙伴可能根据 IP 地址估算大致位置，并处理设备标识符、应用活动、广告展示与互动、崩溃、性能及其他诊断信息，用于投放广告、衡量效果、防范欺诈和改善稳定性。适用地区的隐私选择由 Google UMP 处理。如果设置中提供广告隐私选项，可在那里查看选择或撤回同意。
+
+**联系与保留期限**　如果你发送邮件，我们会用邮件地址、正文和附件处理问题或调查广告。请勿发送敏感信息。邮件只保留到处理问题或履行法定义务所需的期限。可[联系我们](mailto:353360403@qq.com)申请查阅或删除。Google 和 Apple 管理的数据适用各自的保留规则。
+
+[Google Privacy Policy](https://policies.google.com/privacy) · [Google partner disclosures](https://policies.google.com/technologies/partner-sites) · [Apple Privacy Policy](https://www.apple.com/legal/privacy/) · [Support / 技术支持](adgame-support.html)
